@@ -7,6 +7,7 @@ window.EQUIPE = {
   alunos: [
     ['Diogo de Campos Martins', 'Ciências Contábeis', '60007144'],
     ['Eduardo Henrique Zuffo', 'Administração', '60009637'],
+    ['Giovana Paulini', 'Administração', '60007749'],
     ['Gustavo Gabriel dos Santos Sampaio', 'Administração', '60006885'],
     ['Márcio Eller', 'Administração', '60007883'],
     ['Miguel de Lima Balani', 'Administração', '60006229'],
